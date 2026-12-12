@@ -13,6 +13,10 @@ Amplitude's [JavaScript SDK](https://developers.amplitude.com/docs/javascript) m
 
 Thus, in order to interact with Amplitude's JavaScript SDK via Google Tag Manager's custom templates (or any other context where the aforementioned JavaScript features cannot be used), this wrapper is required.
 
+## Development
+
+Building and linting require Yarn Classic and Node.js 20.19+ (20.x), 22.13+ (22.x), or 24 and later.
+
 # How it works
 When the wrapper JavaScript is loaded in the browser, the global method `window._amplitude()` is created for interacting with the wrapper.
 
